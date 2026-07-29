@@ -1,0 +1,13 @@
+employee_id,full_name,department_id,hire_date,departure_date,job_title,salary
+101,Alice Durand,1,2018-07-01,,Software Engineer,72000
+102,Benoît Leroy,1,2022-01-15,,Data Engineer,68000
+103,Claire Moreau,2,2024-05-10,,Account Executive,61000
+104,David Petit,2,2017-09-20,2026-04-01,Sales Manager,59000
+105,Eva Thomas,3,2021-03-02,,HR Business Partner,64000
+106,François Blanc,3,2025-01-10,2026-06-20,Recruiter,54000
+107,Gabriela Ruiz,4,2018-08-15,,Financial Analyst,67000
+108,Hugo Martin,4,2023-02-20,,Controller,62000
+109,Ines Girard,1,2023-09-10,,Product Manager,71000
+110,Julien Robert,2,2017-01-15,2025-12-01,Sales Lead,58000
+111,Karine Simon,3,2020-04-18,,HR Specialist,59000
+112,Luc Morel,4,2025-06-15,,Finance Manager,76000

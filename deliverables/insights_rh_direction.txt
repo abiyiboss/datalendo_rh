@@ -1,0 +1,19 @@
+Analyse RH DataLendo
+
+Objectif
+Transformer les données RH en insights utiles pour la direction.
+
+Constats clés
+- Effectif actif : 9 employés.
+- Départs sur 12 mois : 3.
+- Turnover le plus élevé dans Engineering, Sales et HR.
+- Salaire moyen le plus élevé dans Engineering.
+- Les risques de rétention et de performance doivent être surveillés.
+
+Recommandations
+- Mettre en place un suivi mensuel du turnover.
+- Proposer un plan de coaching dans les équipes à faible performance.
+- Définir une politique de rétention ciblée sur les cohortes sensibles.
+
+Message directeur
+Le tissu RH présente des signaux de tension sur la rétention et la performance dans certaines équipes. Une surveillance régulière, associée à des actions de coaching et de ciblage des départs, permettra de sécuriser les talents clés et d’améliorer la stabilité de l’organisation.

@@ -1,0 +1,4 @@
+turnover_id,employee_id,departure_date,reason,departure_type
+1,104,2026-04-01,Career change,voluntary
+2,106,2026-06-20,Budget cut,involuntary
+3,110,2025-12-01,Resignation,voluntary

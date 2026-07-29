@@ -1,0 +1,5 @@
+department_id,department_name,manager_name,budget
+1,Engineering,A. Martin,1200000
+2,Sales,L. Dubois,800000
+3,HR,C. Lefevre,500000
+4,Finance,R. Chen,650000
